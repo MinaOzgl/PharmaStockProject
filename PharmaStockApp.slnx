@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PharmaStock.Business/PharmaStock.Business.csproj" />
+  <Project Path="PharmaStock.Data/PharmaStock.Data.csproj" />
+  <Project Path="PharmaStock.UI/PharmaStock.UI.csproj" />
+</Solution>

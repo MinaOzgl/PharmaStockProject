@@ -1,0 +1,15 @@
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/bin/Debug/net10.0/PharmaStock.Data.deps.json
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/bin/Debug/net10.0/PharmaStock.Data.runtimeconfig.json
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/bin/Debug/net10.0/PharmaStock.Data.dll
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/bin/Debug/net10.0/PharmaStock.Data.pdb
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.csproj.AssemblyReference.cache
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.GeneratedMSBuildEditorConfig.editorconfig
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.AssemblyInfoInputs.cache
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.AssemblyInfo.cs
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.csproj.CoreCompileInputs.cache
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.sourcelink.json
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.dll
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/refint/PharmaStock.Data.dll
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.pdb
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/PharmaStock.Data.genruntimeconfig.cache
+/Users/minaozgul/Desktop/eczane stok proje/PharmaStock.Data/obj/Debug/net10.0/ref/PharmaStock.Data.dll
